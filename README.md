@@ -6,6 +6,11 @@ A real-time streaming data pipeline that processes e-commerce transactions using
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white)
 
+Apache Kafka and Apache Flink form a powerful combination for real-time data processing. Kafka acts as a distributed streaming platform that reliably ingests, stores, and delivers 
+high-throughput event streams across systems. Flink complements this by providing stateful stream processing capabilities with exactly-once semantics, enabling complex event processing, 
+windowing operations, and real-time aggregations. Together, they create a robust architecture where Kafka handles the messaging layer—ensuring fault-tolerant data distribution—while Flink 
+processes these streams with sub-second latency, transforming raw events into actionable insights for applications like fraud detection, real-time analytics, and IoT monitoring.
+
 
 ## 🎯 Overview
 
