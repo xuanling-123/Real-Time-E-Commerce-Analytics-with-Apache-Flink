@@ -72,37 +72,6 @@ This project demonstrates a production-ready real-time data pipeline that:
 <img width="1798" height="971" alt="image" src="https://github.com/user-attachments/assets/f9b12926-bf3b-4453-aab1-678f2c6063cf" />
 
 
-## 🚀 Installation
-
-### 1. Clone the Repository
-```bash
-git clone https://github.com/yourusername/flink-ecommerce-analytics.git
-cd flink-ecommerce-analytics
-```
-
-### 2. Start Infrastructure Services
-```bash
-cd flink-ecommerce
-docker-compose up -d
-```
-
-This starts:
-- Kafka (localhost:9092)
-- PostgreSQL (localhost:5432)
-- OpenSearch (localhost:9200)
-- OpenSearch Dashboards (localhost:5601)
-
-### 3. Install Python Dependencies
-```bash
-pip install kafka-python faker
-```
-
-### 4. Build Flink Application
-```bash
-cd FlinkCommerce
-mvn clean package
-```
-
 ## 💻 Usage
 
 ### 1. Start the Data Producer
@@ -119,6 +88,9 @@ cd FlinkCommerce
 flink run -c FlinkCommerce.DataStreamJob target/FlinkCommerce-1.0-SNAPSHOT.jar
 ```
 
+<img width="1635" height="968" alt="image" src="https://github.com/user-attachments/assets/f08164be-6579-468a-897f-301d191c6f9a" />
+
+
 ### 3. Access OpenSearch Dashboards
 1. Open browser: `http://localhost:5601`
 2. Create index pattern: `transactions*`
@@ -133,6 +105,11 @@ SELECT * FROM sales_per_category ORDER BY total_sales DESC;
 SELECT * FROM sales_per_day ORDER BY transaction_date DESC;
 SELECT * FROM sales_per_month ORDER BY year DESC, month DESC;
 ```
+
+<img width="420" height="186" alt="image" src="https://github.com/user-attachments/assets/74fe54f0-3f80-42f0-ba3a-781e3a273d23" />
+<img width="278" height="76" alt="image" src="https://github.com/user-attachments/assets/fbdabbaa-f0ea-49a6-9e35-e2fbef31eb61" />
+<img width="248" height="62" alt="image" src="https://github.com/user-attachments/assets/4aed4cae-d930-451d-aaf6-45b7da454097" />
+
 
 ## 📊 Data Flow
 
